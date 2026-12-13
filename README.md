@@ -1,6 +1,6 @@
 # Phamhungvy_Buoi2_laptrinhcobancpp
 lập trình cơ bản-cpp-phạm vỹ
-# Buổi 1 - Lập trình cơ bản C++
+# Buổi 2 - Lập trình cơ bản C++
 - Họ và tên: Phạm Hùng Vỹ
 - MSSV: 2071020204
 - Lớp: CNTT 20-04
